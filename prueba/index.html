@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Página Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">Full Stack</a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#caracteristicas" class="nav-link">Características</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <canvas class="bg-canvas" id="bg-canvas"></canvas>
+      <div class="container">
+        <h1>Construye tu presencia en la web</h1>
+        <p>Una plantilla ligera, moderna y responsive para empezar rápido.</p>
+        <a class="btn cta" href="#contacto">Empezar</a>
+      </div>
+      <svg class="hero-blob" viewBox="0 0 304 112" aria-hidden="true" focusable="false">
+        <polygon id="path-1" fill="rgba(200,155,43,0.35)" points="152,0 192,16 208,56 192,96 152,112 112,96 96,56 112,16"></polygon>
+        <polygon id="path-2" fill="rgba(200,155,43,0.12)" points="152,0 192,16 208,56 192,96 152,112 112,96 96,56 112,16"></polygon>
+      </svg>
+    </section>
+
+    <section id="caracteristicas" class="features container">
+      <h2>Características</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Rápida</h3>
+          <p>HTML, CSS y JS minimalistas para tiempos de carga excelentes.</p>
+        </article>
+        <article class="card">
+          <h3>Responsive</h3>
+          <p>Diseño adaptable que se ve bien en móviles, tabletas y escritorios.</p>
+        </article>
+        <article class="card">
+          <h3>Accesible</h3>
+          <p>Buenas prácticas ARIA y contraste para una experiencia inclusiva.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact">
+      <div class="container">
+        <h2>Contacto</h2>
+        <form class="contact-form" action="#" method="post">
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+          </div>
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> MiSitio. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+  <script type="module" src="./morph.js"></script>
+  <script type="module" src="./headings-draw.js"></script>
+  <script src="./background-canvas.js"></script>
+</body>
+</html>
